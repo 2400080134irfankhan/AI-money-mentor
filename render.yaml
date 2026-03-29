@@ -15,7 +15,8 @@ services:
       - key: GOOGLE_API_KEY
         sync: false
 
-  - type: web_static
+  - type: web
+    runtime: static
     name: ai-money-mentor-web
     rootDir: frontend
     buildCommand: npm install && npm run build
