@@ -12,7 +12,7 @@ import TaxWizard from './pages/tools/TaxWizard'
 import CouplesPlanner from './pages/tools/CouplesPlanner'
 import MFPortfolioXRay from './pages/tools/MFPortfolioXRay'
 
-const API_BASE = '/api'
+const API_BASE = (import.meta.env.VITE_API_BASE_URL || '/api').replace(/\/$/, '')
 const STORAGE_USER_INPUT_KEY = 'wealthmentor.userInput'
 const STORAGE_PLAN_KEY = 'wealthmentor.financialPlan'
 
